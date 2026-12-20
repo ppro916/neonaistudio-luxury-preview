@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chat with Neon AI Studio | Neon AI Studio × AI Nexus</title>
+<meta name="description" content="Send a quick message to Neon AI Studio × AI Nexus. For a fast reply, message us on WhatsApp at +91 9226520552.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://neonaistudio.in/chat.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neon AI Studio × AI Nexus">
+<meta name="application-name" content="Neon AI Studio × AI Nexus">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://neonaistudio.in/chat.html">
+<meta property="og:title" content="Chat with Neon AI Studio | Neon AI Studio × AI Nexus">
+<meta property="og:description" content="Send a quick message to Neon AI Studio × AI Nexus. For a fast reply, message us on WhatsApp at +91 9226520552.">
+<meta property="og:image" content="https://neonaistudio.in/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neon AI Studio × AI Nexus – Ideas into Impact: AI video ads, websites, apps, branding, hosting and SEO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chat with Neon AI Studio | Neon AI Studio × AI Nexus">
+<meta name="twitter:description" content="Send a quick message to Neon AI Studio × AI Nexus. For a fast reply, message us on WhatsApp at +91 9226520552.">
+<meta name="twitter:image" content="https://neonaistudio.in/og-image.png">
+<meta name="twitter:image:alt" content="Neon AI Studio × AI Nexus – Ideas into Impact: AI video ads, websites, apps, branding, hosting and SEO">
+<link rel="icon" href="/neonaistudio-luxury-preview/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/neonaistudio-luxury-preview/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/neonaistudio-luxury-preview/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/neonaistudio-luxury-preview/apple-touch-icon.png">
+<link rel="manifest" href="/neonaistudio-luxury-preview/site.webmanifest">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<script src="cosmic/analytics.js" defer></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background: radial-gradient(circle at 20% 30%, #0a0a1a, #010105);
+  color:#e0e0ff;
+}
+
+/* NAVBAR */
+.glass-nav{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  padding:1rem 2rem;
+  background:rgba(20,20,45,0.5);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(0,255,255,0.2);
+}
+
+.nav-container{
+  max-width:1400px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:1.5rem;
+  font-weight:800;
+  background: linear-gradient(45deg,#0ff,#f0f);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.logo img{height:40px;}
+
+.nav-menu{
+  display:flex;
+  gap:1.5rem;
+  list-style:none;
+}
+
+.nav-menu a{
+  color:#ddd;
+  text-decoration:none;
+}
+
+.nav-menu a:hover{
+  color:#0ff;
+  text-shadow:0 0 5px #0ff;
+}
+
+.menu-toggle{
+  display:none;
+  font-size:1.8rem;
+  color:#fff;
+  background:none;
+  border:none;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.nav-menu{
+  display:none;
+  flex-direction:column;
+  position:absolute;
+  top:70px;
+  left:0;
+  width:100%;
+  background:#000;
+  padding:1rem;
+  text-align:center;
+}
+.nav-menu.active{display:flex;}
+.menu-toggle{display:block;}
+}
+
+/* CHAT BOX */
+.chat-container{
+  max-width:600px;
+  margin:40px auto;
+  background:#0b0b14;
+  border-radius:20px;
+  padding:20px;
+  border:1px solid rgba(0,255,255,0.2);
+  box-shadow:0 0 20px rgba(0,255,255,0.1);
+  display:flex;
+  flex-direction:column;
+  height:70vh;
+}
+
+.messages{
+  flex:1;
+  overflow-y:auto;
+  padding:10px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+/* MESSAGE */
+.msg{
+  max-width:70%;
+  padding:10px 15px;
+  border-radius:15px;
+  font-size:14px;
+}
+
+.user{
+  background:#0ff;
+  color:#000;
+  align-self:flex-end;
+}
+
+.bot{
+  background:#111;
+  border:1px solid #0ff;
+}
+
+/* INPUT */
+.input-box{
+  display:flex;
+  gap:10px;
+  margin-top:10px;
+}
+
+input{
+  flex:1;
+  padding:12px;
+  border-radius:30px;
+  border:1px solid #0ff;
+  background:#111;
+  color:#fff;
+}
+
+button{
+  padding:10px 20px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(90deg,#0ff,#f0f);
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18484453753"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18484453753');
+</script>
+<script src="/neonaistudio-luxury-preview/cosmic/ads-conversions.js" defer></script>
+<link rel="stylesheet" href="/neonaistudio-luxury-preview/cosmic/ads-ui.css">
+</head>
+
+<body>
+<p class="legacy-bar" style="margin:0;padding:10px 16px;text-align:center;font:500 .9rem/1.5 system-ui,sans-serif;background:#070a18;border-bottom:1px solid rgba(0,229,255,.25);color:#cfd8ff">This is an older page. Visit the current site: <a style="color:#00E5FF" href="./">Home</a> · <a style="color:#00E5FF" href="services.html">All services</a> · <a style="color:#00E5FF" href="./#plans">Plans</a> · <a style="color:#00E5FF" href="faq/">FAQ</a></p>
+
+<!-- NAV -->
+<nav class="glass-nav">
+<div class="nav-container">
+
+<div class="logo">
+<img src="neon_ai_studio_logo.png" alt="Neon AI Studio logo" width="40" height="40">
+<span>NEON AI STUDIO</span>
+</div>
+
+<button class="menu-toggle" id="menu-toggle">☰</button>
+
+<ul class="nav-menu" id="nav-menu">
+<li><a href="index.html">Home</a></li>
+<li><a href="ser.html">Services</a></li>
+<li><a href="pricing.html">Pricing</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="custom.html">Custom Plan</a></li>
+<li><a href="chat.html">Chat</a></li>
+</ul>
+
+</div>
+</nav>
+
+<!-- CHAT -->
+<div class="chat-container">
+
+<div id="messages" class="messages"></div>
+
+<div class="input-box">
+<input id="input" placeholder="Type your message...">
+<button onclick="send()">Send</button>
+</div>
+
+</div>
+
+<script>
+document.getElementById("menu-toggle").onclick = function(){
+document.getElementById("nav-menu").classList.toggle("active");
+};
+
+function send(){
+let input = document.getElementById("input");
+let text = input.value.trim();
+if(!text) return;
+
+addMessage(text,"user");
+
+setTimeout(()=>{
+addMessage("We will contact you soon 😊","bot");
+},500);
+
+input.value="";
+}
+
+/* ADD MESSAGE */
+function addMessage(text,type){
+let div = document.createElement("div");
+div.className = "msg "+type;
+div.innerText = text;
+
+document.getElementById("messages").appendChild(div);
+div.scrollIntoView();
+}
+
+/* ENTER KEY */
+document.getElementById("input").addEventListener("keypress",function(e){
+if(e.key==="Enter") send();
+});
+</script>
+
+<footer style="text-align:center;padding:28px 16px 40px;font:400 .9rem/1.8 system-ui,sans-serif;color:#9aa3c7;border-top:1px solid rgba(0,229,255,.18);margin-top:30px">© 2026 Neon AI Studio × AI Nexus · <a style="color:#00E5FF" href="./">Home</a> · <a style="color:#00E5FF" href="about/">About</a> · <a style="color:#00E5FF" href="faq/">FAQ</a> · <a style="color:#00E5FF" href="services.html">All services</a> · <a style="color:#00E5FF" href="privacy.html">Privacy policy</a> · <a style="color:#00E5FF" href="terms.html">Terms</a> · <a style="color:#00E5FF" href="https://wa.me/919226520552" target="_blank" rel="noopener">WhatsApp +91 9226520552</a></footer>
+
+<div class="sticky-cta" role="navigation" aria-label="Quick contact">
+  <a class="btn btn-p" href="https://wa.me/919226520552" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn btn-o" href="tel:+919226520552">Call 92265 20552</a>
+</div>
+</body>
+</html>

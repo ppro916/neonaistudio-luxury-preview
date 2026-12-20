@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Login | Neon AI Studio × AI Nexus</title>
+<meta name="description" content="Client sign-in page for Neon AI Studio × AI Nexus. To order or ask a question, message us on WhatsApp at +91 9226520552.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neon AI Studio × AI Nexus">
+<meta name="application-name" content="Neon AI Studio × AI Nexus">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://neonaistudio.in/login.html">
+<meta property="og:title" content="Client Login | Neon AI Studio × AI Nexus">
+<meta property="og:description" content="Client sign-in page for Neon AI Studio × AI Nexus. To order or ask a question, message us on WhatsApp at +91 9226520552.">
+<meta property="og:image" content="https://neonaistudio.in/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neon AI Studio × AI Nexus – Ideas into Impact: AI video ads, websites, apps, branding, hosting and SEO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Client Login | Neon AI Studio × AI Nexus">
+<meta name="twitter:description" content="Client sign-in page for Neon AI Studio × AI Nexus. To order or ask a question, message us on WhatsApp at +91 9226520552.">
+<meta name="twitter:image" content="https://neonaistudio.in/og-image.png">
+<meta name="twitter:image:alt" content="Neon AI Studio × AI Nexus – Ideas into Impact: AI video ads, websites, apps, branding, hosting and SEO">
+<link rel="icon" href="/neonaistudio-luxury-preview/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/neonaistudio-luxury-preview/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/neonaistudio-luxury-preview/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/neonaistudio-luxury-preview/apple-touch-icon.png">
+<link rel="manifest" href="/neonaistudio-luxury-preview/site.webmanifest">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<script src="cosmic/analytics.js" defer></script>
+
+<style>
+body{
+  background:#05050a;
+  color:#fff;
+  font-family:Arial;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.box{
+  background:#0b0b14;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  border:1px solid #0ff;
+}
+
+button{
+  padding:12px 20px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(90deg,#0ff,#f0f);
+  font-weight:bold;
+  cursor:pointer;
+}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18484453753"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18484453753');
+</script>
+<script src="/neonaistudio-luxury-preview/cosmic/ads-conversions.js" defer></script>
+<link rel="stylesheet" href="/neonaistudio-luxury-preview/cosmic/ads-ui.css">
+</head>
+
+<body>
+<p class="legacy-bar" style="margin:0;padding:10px 16px;text-align:center;font:500 .9rem/1.5 system-ui,sans-serif;background:#070a18;border-bottom:1px solid rgba(0,229,255,.25);color:#cfd8ff">This is an older page. Visit the current site: <a style="color:#00E5FF" href="./">Home</a> · <a style="color:#00E5FF" href="services.html">All services</a> · <a style="color:#00E5FF" href="./#plans">Plans</a> · <a style="color:#00E5FF" href="faq/">FAQ</a></p>
+
+<div class="box">
+<h2>Login with Google</h2>
+<button onclick="googleLogin()">Continue with Google</button>
+</div>
+
+<!-- 🔥 Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+
+<script>
+/* 🔥 PASTE YOUR FIREBASE CONFIG HERE */
+const firebaseConfig = {
+  apiKey: "YOUR_KEY",
+  authDomain: "YOUR_DOMAIN",
+  projectId: "YOUR_ID",
+  appId: "YOUR_APP_ID"
+};
+
+firebase.initializeApp(firebaseConfig);
+const auth = firebase.auth();
+
+/* GOOGLE LOGIN */
+function googleLogin(){
+  const provider = new firebase.auth.GoogleAuthProvider();
+
+  auth.signInWithPopup(provider)
+    .then((result)=>{
+      const user = result.user;
+      alert("Welcome " + user.displayName + " 😍");
+
+      // 👉 redirect after login
+      window.location.href = "index.html";
+    })
+    .catch((error)=>{
+      alert(error.message);
+    });
+}
+</script>
+
+<footer style="text-align:center;padding:28px 16px 40px;font:400 .9rem/1.8 system-ui,sans-serif;color:#9aa3c7;border-top:1px solid rgba(0,229,255,.18);margin-top:30px">© 2026 Neon AI Studio × AI Nexus · <a style="color:#00E5FF" href="./">Home</a> · <a style="color:#00E5FF" href="about/">About</a> · <a style="color:#00E5FF" href="faq/">FAQ</a> · <a style="color:#00E5FF" href="services.html">All services</a> · <a style="color:#00E5FF" href="privacy.html">Privacy policy</a> · <a style="color:#00E5FF" href="terms.html">Terms</a> · <a style="color:#00E5FF" href="https://wa.me/919226520552" target="_blank" rel="noopener">WhatsApp +91 9226520552</a></footer>
+
+<div class="sticky-cta" role="navigation" aria-label="Quick contact">
+  <a class="btn btn-p" href="https://wa.me/919226520552" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn btn-o" href="tel:+919226520552">Call 92265 20552</a>
+</div>
+</body>
+</html>
