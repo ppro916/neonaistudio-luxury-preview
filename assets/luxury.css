@@ -198,3 +198,14 @@ footer{padding:72px 0 36px}
  .mbar svg{width:17px;height:17px;fill:currentColor}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Cookie consent banner, Obsidian & Champagne Gold */
+.consent{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:150;width:min(620px,calc(100% - 28px));display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:16px 20px;border:1px solid rgba(214,179,106,.38);background:rgba(14,14,17,.96);box-shadow:0 20px 60px rgba(0,0,0,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-family:"Inter",system-ui,sans-serif;font-size:13.5px;font-weight:300}
+.consent p{margin:0;flex:1 1 280px;color:#CFC9BC;line-height:1.55}
+.consent a{color:#D6B36A;text-decoration:none;border-bottom:1px solid rgba(214,179,106,.4)}
+.consent div{display:flex;gap:8px}
+.consent button{min-height:40px;padding:0 18px;font-family:inherit;font-size:12px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;border-radius:0}
+.consent button[data-c="denied"]{background:transparent;border:1px solid rgba(236,231,220,.28);color:#ECE7DC}
+.consent button[data-c="granted"]{background:#D6B36A;border:1px solid #D6B36A;color:#0A0A0C;font-weight:500}
+.consent button[data-c="granted"] span{background:none;-webkit-text-fill-color:currentColor;color:inherit}
+@media (max-width:600px){.consent{bottom:12px;padding:14px 16px}.consent div{width:100%}.consent button{flex:1}}

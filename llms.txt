@@ -1,10 +1,11 @@
 # Neon AI Studio × AI Nexus
 
-> Neon AI Studio × AI Nexus (also known as AI Nexus, Neon AI Studio and NeonAiStudio; website https://neonaistudio.in) is a creative and technology studio based in Akot, Akola district, Maharashtra, India. It creates AI video ads and video production, websites, Android and iOS apps, logo and brand design, graphics, 3D modelling, custom software, WhatsApp/AI chatbot automation, web hosting and HTTPS security. It serves businesses in India and works remotely with clients in the UAE (Dubai), Kuwait, Luxembourg, Japan and worldwide. Communication is in English, Hindi and Marathi.
+> Neon AI Studio × AI Nexus (also known as AI Nexus, Neon AI Studio and NeonAiStudio; website https://neonaistudio.in) is an AI-first creative and technology studio based in Akot, Akola district, Maharashtra, India. Its core services are: (1) AI Video & Ads, (2) AI-Powered Websites & Mobile Apps (Android and iOS), (3) Custom AI Software & Automation (custom software, AI chatbots, WhatsApp automation), and (4) 3D & Branding (logo design, brand identity, graphics, 3D modelling). It also offers web hosting and HTTPS security. It serves businesses in India and works remotely with clients in the UAE (Dubai), Kuwait, Luxembourg, Japan and worldwide. Communication is in English, Hindi and Marathi.
 
 ## Key facts
 
 - Brand: Neon AI Studio × AI Nexus
+- Positioning: AI-first creative & tech studio
 - Website: https://neonaistudio.in/
 - WhatsApp / Call 1: +91 92265 20552
 - WhatsApp / Call 2: +91 70388 21854
@@ -12,18 +13,34 @@
 - Instagram: https://instagram.com/ai.nexus07
 - YouTube: https://www.youtube.com/@ainexus-07A.P
 - Location: Akot, Akola district, Maharashtra, India
-- Regions served: India, UAE (Dubai), Kuwait, Luxembourg, Japan, and worldwide (remote delivery)
+- Markets served: India, UAE (Dubai), Kuwait, Luxembourg, Japan, and worldwide (remote delivery)
 - Languages: English, Hindi, Marathi
 
 ## Services
 
-- AI video ads, AI video generation, cinematic videos, wedding invitation videos, real-estate walkthrough videos
-- Website development, web hosting, HTTPS security
+### 1. AI Video & Ads
+- AI video ads and reels
+- AI video generation
+- Cinematic video creation
+- Wedding invitation videos
+- Real-estate walkthrough videos
+- AI product photography
+
+### 2. AI-Powered Websites & Mobile Apps
+- Website development (business, e-commerce, landing pages)
 - Android and iOS app development
-- Custom software development
-- Logo design, brand identity, graphics and banner design, AI product photography
+- Web hosting and HTTPS security
+- SEO and digital marketing
+
+### 3. Custom AI Software & Automation
+- Custom software development (billing, records, dashboards)
+- WhatsApp automation and AI chatbots
+- Promotional call automation
+
+### 4. 3D & Branding
+- Logo design and brand identity
+- Graphics designing and banner design
 - 3D modelling
-- WhatsApp automation, AI chatbots, promotional call automation
 
 ## Prices (INR, as published on the website)
 
@@ -41,7 +58,7 @@
 
 ## Pages
 
-- [Home: overview of Neon AI Studio services, contact numbers, process, plans and FAQ](https://neonaistudio.in/)
+- [Home: AI-first overview of services, contact numbers, process, plans and FAQ](https://neonaistudio.in/)
 - [All services grouped by category](https://neonaistudio.in/services.html)
 - [AI video ads and Instagram/YouTube reels](https://neonaistudio.in/ai-video-ads/)
 - [AI video generation](https://neonaistudio.in/ai-video-generation/)
@@ -49,11 +66,11 @@
 - [Wedding invitation videos](https://neonaistudio.in/wedding-invitation-videos/)
 - [Real-estate walkthrough videos](https://neonaistudio.in/real-estate-walkthrough/)
 - [AI product photography](https://neonaistudio.in/ai-product-photography/)
-- [Overview of website, app and custom software development](https://neonaistudio.in/web-app-development/)
+- [AI-powered websites and mobile apps overview](https://neonaistudio.in/web-app-development/)
 - [Website development: business, e-commerce and landing pages](https://neonaistudio.in/web-development/)
 - [Android and iOS app development](https://neonaistudio.in/app-development/)
 - [Custom software development: billing, records, dashboards](https://neonaistudio.in/software-development/)
-- [Overview of branding, 3D modelling and custom software](https://neonaistudio.in/branding-3d-software/)
+- [3D, branding and custom software overview](https://neonaistudio.in/branding-3d-software/)
 - [Logo design and brand identity kits](https://neonaistudio.in/logo-design/)
 - [Graphics designing](https://neonaistudio.in/graphics-designing/)
 - [Banner designing](https://neonaistudio.in/banner-design/)
@@ -65,7 +82,5 @@
 - [Privacy policy](https://neonaistudio.in/privacy.html)
 - [Terms](https://neonaistudio.in/terms.html)
 
-## More detail
-
-- [Full description for AI](https://neonaistudio.in/llms-full.txt)
 - [Sitemap](https://neonaistudio.in/sitemap.xml)
+- [Full description for AI](https://neonaistudio.in/llms-full.txt)
